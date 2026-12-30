@@ -1,0 +1,21 @@
+Semantic Tags
+
+header tag - <header> - used to mention logos, navigation links and title og the page, login button
+
+footer tag - <footer> - used to mention all the details, copyrights, addresses, maps, or any other
+
+main tag - <main> - used to mention the main purpose/ content of the page
+
+section - <section> - Used to mention the contents into sections
+
+class and ids - to identify 
+to point out a group of elements - class
+id - to point a particular element only.
+
+aside - <aside> - To mention a part of information or tags aside some main or any semantic tag
+
+article - <article> - Some porttion used to give some information or some tags
+
+blogs - static pages  - travel, foods
+
+div - some portion of information are grouped together.
